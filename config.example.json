@@ -1,0 +1,5 @@
+{
+  "server_ip": "192.0.2.10",
+  "media_dir": "private/HomePlay",
+  "bind": "127.0.0.1"
+}

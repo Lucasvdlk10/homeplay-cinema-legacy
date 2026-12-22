@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Vector replacement for the original PNG banner (binary assets are not included in this export). -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="320dp" android:height="180dp"
+    android:viewportWidth="320" android:viewportHeight="180">
+    <path android:fillColor="#111827" android:pathData="M0,0h320v180h-320z"/>
+    <path android:fillColor="#E11D48" android:pathData="M118,58h84l-10,84h-64z"/>
+    <path android:fillColor="#FACC15" android:pathData="M118,58h16l5,84h-11zM152,58h16l2,84h-15zM186,58h16l-10,84h-11z"/>
+    <path android:fillColor="#FFFFFF" android:pathData="M148,82l32,19l-32,19z"/>
+    <path android:fillColor="#FFF7ED" android:pathData="M122,58a12,12 0 1,1 15,-18a14,14 0 1,1 22,-9a14,14 0 1,1 22,6a12,12 0 1,1 19,21z"/>
+</vector>

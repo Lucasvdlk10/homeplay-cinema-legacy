@@ -1,0 +1,12 @@
+<resources>
+    <style name="CinemaTheme" parent="android:style/Theme.Material.NoActionBar.Fullscreen">
+        <item name="android:colorAccent">#F1C269</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:navigationBarColor">#080E1B</item>
+        <item name="android:alertDialogTheme">@style/CinemaDialog</item>
+    </style>
+    <style name="CinemaDialog" parent="android:style/Theme.Material.Dialog.Alert">
+        <item name="android:windowBackground">@drawable/cinema_dialog</item>
+        <item name="android:colorAccent">#F1C269</item>
+    </style>
+</resources>
